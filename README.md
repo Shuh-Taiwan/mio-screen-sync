@@ -44,4 +44,4 @@ PC → 手機：
 ## 其他
 
 - 授權：保留所有權利（見 LICENSE）
-- 打賞：Ko-fi（連結準備中）
+- 打賞：[Ko-fi](https://ko-fi.com/shuhtaiwan)
